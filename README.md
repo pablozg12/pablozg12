@@ -8,7 +8,7 @@ I enjoy taking abstract business logic and translating it into clean, maintainab
 - 🎓 Software Engineering student at [ITSON](https://www.itson.mx/portalinstitucional/).
 - 💼 Experienced in building custom REST APIs, managing relational database schemas, and developing server-side features. I work primarily with object-oriented architectures, structured data workflows, and backend patterns designed for real-world reliability.
 - ⚙️ **Technical Toolbox:** 
-  - **Languages:** Java, C#, Python, MySQL, JavaScript, HTML, CSS
+  - **Languages:** Java, C#, Python
   - **Backend & Data:** REST APIs, Relational Database Design, MVC Architecture, Object-Oriented Programming (OOP)
   - **Tools & Workflow:** Git, GitHub, Postman, Relational DBMS (MySQL), SOLID Principles, Clean Code
 - 🧠 Currently focus on backend ecosystems, microservices concepts, cloud-native deployments, query performance tuning, and CI/CD automation practices.
