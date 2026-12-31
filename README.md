@@ -1,4 +1,4 @@
-# Hello there! i'm Pablo <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+# Hello! i'm Pablo
 
 I'm a software engineering student who's looking forward to learn more and build cool stuff
 
